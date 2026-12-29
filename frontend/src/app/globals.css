@@ -1,0 +1,105 @@
+﻿
+@import "tailwindcss";
+
+/* CLOAKFRAME — Brand typography */
+@font-face {
+  font-family: "Naitheg";
+  src: url("/naitheg/Naitheg.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* CLOAKFRAME — Theme */
+@theme {
+  --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
+  --font-mono: var(--font-code), ui-monospace, SFMono-Regular, monospace;
+  --font-naitheg: "Naitheg", sans-serif;
+
+  --color-ink: #171717;
+  --color-bone: #F2EFE8;
+  --color-signal: #FF593D;
+  --color-warm-grey: #A7A49E;
+  --color-white: #FFFFFF;
+}
+
+/* Base styles */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #F2EFE8;
+    color: #171717;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #FF593D;
+    color: #FFFFFF;
+  }
+}
+
+/* Logo typography */
+.font-naitheg {
+  font-family: "Naitheg", sans-serif;
+}
+
+/* Editorial paper texture */
+.bg-editorial-paper {
+  background-color: #F2EFE8;
+  background-image:
+    linear-gradient(to right, rgba(23, 23, 23, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 23, 23, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Editorial cards */
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #171717;
+  box-shadow: 4px 4px 0px #171717;
+}
+
+/* Halftone texture */
+.halftone-overlay {
+  background-image: radial-gradient(#FF593D 1.25px, transparent 1.25px);
+  background-size: 6px 6px;
+}
+
+/* Scanline texture */
+.scanline-overlay {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(255, 89, 61, 0.16) 4px
+  );
+}
+
+/* Ticker animation */
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 28s linear infinite;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+}

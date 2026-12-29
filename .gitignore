@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
+*.db
+temp_jobs/
+temp_verify/
+backend/*.mp4
+backend/*.jpg
+_frontend_backup/
+*.backup.tsx
+*dump*.txt
