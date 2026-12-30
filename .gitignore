@@ -13,3 +13,4 @@ backend/*.jpg
 _frontend_backup/
 *.backup.tsx
 *dump*.txt
+*.pt

@@ -1,7 +1,7 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
-import { Eye, ScanEye, ShieldCheck, Sparkles, Layers, Smartphone } from "lucide-react";
+import { Eye, ScanEye, ShieldCheck, Sparkles, Smartphone } from "lucide-react";
 import { CARDS, CardVideo } from "../home/cards";
 
 const CAPTIONS = [
@@ -13,7 +13,6 @@ const CAPTIONS = [
 
 const PILLS = [
   { label: "Social uploads", Icon: Smartphone, detail: "A frequency-domain mark, designed to hold up after re-compression. Test your own export." },
-  { label: "Edge jitter", Icon: Layers, detail: "Small changes along edges, intended to make automated motion analysis harder." },
   { label: "Metadata scrub", Icon: ShieldCheck, detail: "Removes device and location data and links a certificate to your handle." },
   { label: "Easy on the eye", Icon: Sparkles, detail: "Changes are kept subtle. Watch your copy before you post it." },
 ];
@@ -50,7 +49,7 @@ export default function Explore({ aiView, onToggle }: { aiView: boolean; onToggl
           className={`mt-5 inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-ink px-5 py-3 text-sm font-bold shadow-[3px_3px_0px_#171717] transition hover:-translate-y-0.5 active:scale-95 ${aiView ? "bg-signal text-ink" : "bg-white text-ink"}`}
         >
           {aiView ? <ScanEye className="h-4 w-4" /> : <Eye className="h-4 w-4 text-signal" />}
-          {aiView ? "Distorted view (illustration)" : "Normal playback"}
+          {aiView ? "Visual effect (demo only)" : "Normal playback"}
         </button>
       </div>
 
